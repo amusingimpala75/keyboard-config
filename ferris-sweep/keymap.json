@@ -45,7 +45,7 @@
     [                           // Layer 6: Numbers / math (right ring)
       "KC_PSLS", "KC_7", "KC_8", "KC_9",    "KC_PPLS", "KC_TRNS", "KC_TRNS", "KC_TRNS", "KC_TRNS", "KC_TRNS",
       "KC_0",    "KC_1", "KC_2", "KC_3",    "KC_PMNS", "KC_TRNS", "KC_TRNS", "KC_TRNS", "KC_NO",   "KC_TRNS",
-      "KC_PAST", "KC_4", "KC_5", "KC_6",    "KC_PEQL", "KC_TRNS", "KC_TRNS", "KC_TRNS", "KC_TRNS", "KC_TRNS",
+      "KC_PAST", "KC_4", "KC_5", "KC_6",    "KC_EQL",  "KC_TRNS", "KC_TRNS", "KC_TRNS", "KC_TRNS", "KC_TRNS",
                                  "KC_TRNS", "KC_TRNS", "KC_TRNS", "KC_TRNS"
     ],
     [                           // Layer 7: Control chars (right thumb [inner])
